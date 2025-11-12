@@ -1,0 +1,98 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    background: linear-gradient(120deg, #a1c4fd, #c2e9fb);
+    color: #333;
+    text-align: center;
+  }
+  
+  header {
+    background-color: #fff;
+    padding: 20px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  }
+  
+  nav {
+    background-color: #f0f7ff;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding: 10px;
+  }
+  
+  .tablink {
+    background: #ffffff;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: 500;
+  }
+  
+  .tablink:hover {
+    background-color: #a1c4fd;
+    color: white;
+  }
+  
+  main {
+    padding: 20px;
+  }
+  
+  .tabcontent {
+    display: none;
+    animation: fadeEffect 0.5s;
+  }
+  
+  .video-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+  
+  iframe {
+    width: 300px;
+    height: 170px;
+    border-radius: 12px;
+    border: none;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  }
+  
+  article {
+    background: white;
+    border-radius: 15px;
+    padding: 15px;
+    margin: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  }
+  
+  button#startMeditation {
+    background-color: #4a90e2;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+    margin-top: 10px;
+    font-size: 15px;
+  }
+  
+  button#startMeditation:hover {
+    background-color: #357ABD;
+  }
+  
+  footer {
+    background-color: white;
+    padding: 10px;
+    margin-top: 20px;
+    font-size: 14px;
+    color: #555;
+    box-shadow: 0 -2px 5px rgba(0,0,0,0.05);
+  }
+  
+  @keyframes fadeEffect {
+    from {opacity: 0;}
+    to {opacity: 1;}
+  }
+  
